@@ -1,0 +1,5 @@
+{
+  "name": "Nutritional Balance Diet Game",
+  "description": "A fun, interactive drag-and-drop game for students to learn about building a balanced diet based on the six main food groups. Users can create daily meal plans and receive instant feedback and a score based on nutritional balance.",
+  "requestFramePermissions": []
+}
